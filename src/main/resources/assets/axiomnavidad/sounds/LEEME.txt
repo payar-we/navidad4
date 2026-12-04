@@ -1,0 +1,5 @@
+Pon aquí los archivos de música en formato .ogg:
+  carol_of_the_bells.ogg   -> se usa con /axiom sonido carol_of_the_bells
+Para añadir otra canción: pon nombre.ogg aquí y añade su entrada en ../sounds.json
+y luego usa /axiom sonido nombre
+(Si tienes un mp3: ffmpeg -i cancion.mp3 cancion.ogg)

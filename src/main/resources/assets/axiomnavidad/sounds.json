@@ -1,0 +1,50 @@
+{
+  "carol_of_the_bells": {
+    "sounds": [
+      {
+        "name": "axiomnavidad:carol_of_the_bells",
+        "stream": true
+      }
+    ]
+  },
+  "muerte_navidad": {
+    "sounds": [
+      {
+        "name": "axiomnavidad:muerte_navidad",
+        "stream": false
+      }
+    ]
+  },
+  "deck_the_halls": {
+    "sounds": [
+      {
+        "name": "axiomnavidad:deck_the_halls",
+        "stream": true
+      }
+    ]
+  },
+  "jingle_bells": {
+    "sounds": [
+      {
+        "name": "axiomnavidad:jingle_bells",
+        "stream": true
+      }
+    ]
+  },
+  "o_christmas_tree": {
+    "sounds": [
+      {
+        "name": "axiomnavidad:o_christmas_tree",
+        "stream": true
+      }
+    ]
+  },
+  "batalla": {
+    "sounds": [
+      {
+        "name": "axiomnavidad:carol_of_the_bells",
+        "stream": true
+      }
+    ]
+  }
+}
